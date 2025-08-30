@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Login</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #fafafa;
+    }
+
+    .container {
+      width: 350px;
+      padding: 40px 30px;
+      border: 1px solid #dbdbdb;
+      background: linear-gradient(135deg, #8e2de2, #ff6a00);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .logo {
+      font-family: "Brush Script MT", cursive;
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .input-box {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      font-size: 14px;
+      border: 1px solid #dbdbdb;
+      border-radius: 4px;
+      outline: none;
+      background-color: #fafafa;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      background-color: #3897f0;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .login-btn:hover {
+      background-color: #3183d6;
+    }
+
+    .or {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+      color: #8e8e8e;
+      font-size: 13px;
+    }
+
+    .or::before, .or::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #dbdbdb;
+    }
+
+    .or span {
+      margin: 0 10px;
+    }
+
+    .facebook-login {
+      color:white;
+      font-weight: bold;
+      font-size: 14px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .forgot {
+      margin-top: 15px;
+      font-size: 12px;
+      color:white;
+      cursor: pointer;
+      text-align: right;
+    }
+
+    .signup{
+        font-size: 12px;
+    }
+
+   
+  </style>
+</head>
+<body>
+  <div>
+    <div class="container">
+      <div class="logo">Instagram</div>
+      <div class="input-box">
+        <input type="text" id="username" placeholder="Phone number, username, or email">
+      </div>
+      <div class="input-box">
+        <input type="password" id="password" placeholder="Password">
+      </div>
+       <div class="forgot">Forgot password?</div><br>
+      <button class="login-btn" onclick="login()">Log In</button>
+      
+      <div class="or"><span>OR</span></div>
+      <div class="facebook-login">Log in with Facebook</div>
+     
+      <br><br><br>
+      <div class="signup">Don’t have an account? <a href="#">Sign up</a></div> 
+    </div>
+    
+   
+     
+    
+  </div>
+
+  <script>
+    function login() {
+      let username = document.getElementById("username").value;
+      let password = document.getElementById("password").value;
+
+      if (username === "" || password === "") {
+        alert("Please enter username and password!");
+      } else {
+        alert("Logged in as " + username);
+      }
+    }
+  </script>
+</body>
+</html>
